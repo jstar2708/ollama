@@ -1,0 +1,18 @@
+# --- FRAMEWORK & AGENTS ---
+langchain
+langchain-community
+langchain-core
+langchain-classic
+
+# --- MODELS (PICK YOUR FAVORITES) ---
+langchain-ollama
+
+# --- TOOLS & DATA ---
+chroma
+pypdf
+wikipedia
+duckduckgo-search
+youtube-transcript-api
+
+# --- UI & UTILS ---
+python-dotenv
